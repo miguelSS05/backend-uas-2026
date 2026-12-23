@@ -1,0 +1,22 @@
+{
+  "name": "practica_3_5_soto_miguel",
+  "version": "1.1.0",
+  "description": "Clon modular de ls en TypeScript (ESM) con lectura asíncrona paralela y manejo resiliente de errores",
+  "type": "module",
+  "main": "./dist/cli.js",
+  "bin": {
+    "ls-clone-ts": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "start": "node dist/cli.js",
+    "dev": "tsc && node dist/cli.js"
+  },
+  "author": "Miguel Soto",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
